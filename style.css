@@ -1,0 +1,121 @@
+body {
+    background-color: darkseagreen;
+}
+img {
+    width: 300px;
+    height: auto;
+}
+a {
+    font-size: xx-large;
+}
+h1 {
+    text-align: center;
+}
+footer {
+    text-align: center;
+}
+
+
+.simpsons {
+    background-image: url("https://lh5.googleusercontent.com/-IwJg9nIlqd8/UwlThsMVyAI/AAAAAAAAAME/AB4x3jMhcR0/s912/Clouds.png");
+    background-size: cover;
+    width: 800px;
+    height: fit-content;
+    color: yellow;
+}
+.simpsons img {
+    width: auto;
+    height: 150px;
+}
+.frieren {
+    background-image: url("https://scifiwright.com/wp-content/uploads/2025/03/Frieren-6.webp");
+    background-size: cover;
+    width: 800px;
+    height: fit-content;
+    color: white;
+}
+.office {
+    background-image: url("https://www.simplyrecipes.com/thmb/wHwxKKIlzX0kHA_gL4wbITIpCFA=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/__opt__aboutcom__coeus__resources__content_migration__simply_recipes__uploads__2004__09__lime-jello-salad-horiz-a-1260-7a49ea88792242a2b5971e3511040cc3.jpg");
+    background-position: center;
+    width: 800px;
+    height: fit-content;
+    font-size: 150%;
+}
+
+#emphasize1:hover {
+    font-size: smaller;
+    color: gray;
+    transition: 2s;
+}
+#emphasize2:hover {
+    font-weight: bolder;
+    font-size: larger;
+    color: gold;
+    transition: 0.5s;
+}
+#emphasize3:hover {
+    font-weight: bolder;
+    font-size: larger;
+    color: blueviolet;
+    transition: 1s;
+}
+#emphasize4:hover {
+    font-weight: bolder;
+    font-size: larger;
+    color: teal;
+    transition: 0.25s;
+}
+#emphasize5:hover {
+    font-weight: bolder;
+    font-size: larger;
+    color: red;
+}
+#emphasize6:hover {
+    font-weight: bolder;
+    font-size: larger;
+    color: maroon;
+    transition: 1s;
+}
+#emphasize7:hover {
+    font-size: xx-large;
+    font-weight: bolder;
+    transition: 10s;
+}
+
+
+.surprise {
+    top: 0%;
+    left: 0%;
+    position: fixed;
+    visibility: hidden;
+    height: 1px;
+    width: auto;
+    font-size: 500%;
+    color: red;
+}
+#jumpscare:hover .surprise {
+    visibility: visible;
+    z-index: 1;
+    height: 1000px;
+    transition: 0.5s;
+}
+#jumpscare {
+    width: 300px;
+    height: auto;
+}
+
+
+body.activities div:hover {
+    font-size: x-large;
+    transition: 1s;
+}
+.videogame {
+    background-color: black;
+    color: lime;
+}
+.soccer {
+    background-color: white;
+}
+.viola {
+    background-color: burlywood;
+}
